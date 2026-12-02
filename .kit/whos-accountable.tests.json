@@ -12,7 +12,7 @@
     { "file": "frontend/src/App.test.tsx", "title": "best page requests direction=best (BEH-LEADER-2)" }
   ],
   "BEH-SCOPE-1": [
-    { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Every_company_is_identified_by_a_companies_house_number" }
+    { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Every_uk_company_is_identified_by_a_companies_house_number" }
   ],
   "BEH-SCOPE-2": [
     { "file": "backend/Balenthiran.WhosAccountable.Tests/ApiTests.cs", "title": "BEH_SCOPE_2_a_visitor_cannot_write_through_any_route" }
@@ -47,10 +47,14 @@
   "BEH-DATA-2": [
     { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Every_record_links_to_its_published_source_with_a_retrieval_date" }
   ],
+  "BEH-DATA-3": [
+    { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "The_cohort_is_150_uk_companies_and_16_us_power_parents" },
+    { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "The_real_cohort_loads_through_the_same_loader_as_the_engine" }
+  ],
   "BEH-DATA-4": [
     { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "The_real_cohort_loads_through_the_same_loader_as_the_engine" },
     { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Every_oil_and_gas_company_is_tagged_and_holds_only_emissions" },
-    { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Every_heavy_industry_company_is_tagged_and_holds_only_emissions" },
+    { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Every_industrials_company_carries_one_slice_tag_and_holds_only_emissions" },
     { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Each_emitter_holds_one_year_of_verified_emissions_and_no_intensity" },
     { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "Each_company_holds_exactly_one_year_so_the_engine_does_not_double_count" },
     { "file": "backend/Balenthiran.WhosAccountable.Tests/RealCohortTests.cs", "title": "An_edm_spill_is_never_recorded_as_a_fine" }
